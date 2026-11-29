@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Not Just Sports | Same Game. Equal Rights.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy-dark: #132035;
+            --navy-deep: #0b1320;
+            --royal-blue: #183D8C;
+            --cream-bg: #F3EFE6;
+            --cream-card: #FAF8F3;
+            --accent-orange: #E66C2C;
+            --text-dark: #141820;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        html {
+            font-size: 40px; /* Base general en computadora: 40px */
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--cream-bg);
+            background-image: radial-gradient(rgba(24, 61, 140, 0.08) 1px, transparent 0);
+            background-size: 26px 26px;
+            color: var(--text-dark);
+            line-height: 1.5;
+            overflow-x: hidden;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: rgba(19, 32, 53, 0.98);
+            backdrop-filter: blur(8px);
+            padding: 0.55rem 4%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 5px solid var(--accent-orange);
+        }
+
+        nav .brand {
+            color: var(--cream-bg);
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(0.85rem, 1.3vw, 1.25rem);
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        nav .brand span {
+            color: var(--accent-orange);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: var(--cream-bg);
+            text-decoration: none;
+            font-weight: 800;
+            font-size: clamp(0.5rem, 0.7vw, 0.72rem);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--accent-orange);
+        }
+
+        /* Hero Section Full-Bleed */
+        header {
+            position: relative;
+            min-height: calc(100vh - 2.4rem);
+            width: 100%;
+            background: radial-gradient(circle at 75% 50%, #1e3b6e 0%, var(--navy-dark) 55%, var(--navy-deep) 100%);
+            color: var(--cream-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.8rem 4%;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            width: 100%;
+            max-width: 1850px;
+            display: grid;
+            grid-template-columns: 1.18fr 0.82fr;
+            align-items: center;
+            gap: 1.5rem;
+            z-index: 2;
+        }
+
+        .hero-text {
+            text-align: left;
+        }
+
+        .bg-graphic {
+            position: absolute;
+            opacity: 0.12;
+            pointer-events: none;
+        }
+
+        .graphic-left {
+            top: 6%;
+            left: 1%;
+            width: 6.5rem;
+            transform: rotate(-15deg);
+            animation: floatSlow 6s ease-in-out infinite;
+        }
+
+        .graphic-right {
+            bottom: 4%;
+            right: 1%;
+            width: 7.5rem;
+            transform: rotate(12deg);
+            animation: floatSlow 7s ease-in-out infinite reverse;
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0) rotate(-10deg); }
+            50% { transform: translateY(-18px) rotate(-5deg); }
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background-color: rgba(230, 108, 44, 0.22);
+            border: 3px solid var(--accent-orange);
+            color: var(--accent-orange);
+            padding: 0.35rem 0.9rem;
+            border-radius: 50px;
+            font-size: clamp(0.52rem, 0.68vw, 0.72rem);
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 0.8rem;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.1rem, 4.6vw, 4.8rem);
+            font-weight: 900;
+            line-height: 1.02;
+            color: var(--cream-bg);
+            margin-bottom: 0.65rem;
+        }
+
+        header h1 span {
+            color: var(--royal-blue);
+            background-color: var(--cream-bg);
+            padding: 2px 0.7rem;
+            border-radius: 14px;
+            display: inline-block;
+            transform: rotate(-1.5deg);
+            margin-top: 6px;
+        }
+
+        header .slogan {
+            font-size: clamp(0.75rem, 1.35vw, 1.25rem);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--accent-orange);
+            font-weight: 900;
+            margin-bottom: 0.75rem;
+        }
+
+        .hero-subtext {
+            font-size: clamp(0.68rem, 0.88vw, 0.92rem);
+            color: #e4eaf3;
+            max-width: 22rem;
+            margin-bottom: 1.3rem;
+            line-height: 1.5;
+        }
+
+        .hero-actions {
+            display: flex;
+            justify-content: flex-start;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background-color: var(--accent-orange);
+            color: #fff;
+            padding: 0.65rem 1.4rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: clamp(0.58rem, 0.72vw, 0.78rem);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 10px 25px rgba(230, 108, 44, 0.45);
+            transition: all 0.25s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #cf591d;
+            transform: translateY(-4px);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background-color: transparent;
+            color: var(--cream-bg);
+            border: 3px solid var(--cream-bg);
+            padding: 0.65rem 1.4rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: clamp(0.58rem, 0.72vw, 0.78rem);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.25s ease;
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--cream-bg);
+            color: var(--navy-dark);
+            transform: translateY(-4px);
+        }
+
+        /* Logo Gigante a la Derecha */
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo-wrapper {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo-wrapper::before {
+            content: "";
+            position: absolute;
+            inset: -0.55rem;
+            border-radius: 50%;
+            border: 5px dashed var(--accent-orange);
+            animation: spinSlow 28s linear infinite;
+        }
+
+        .logo-wrapper::after {
+            content: "";
+            position: absolute;
+            inset: -1.1rem;
+            border-radius: 50%;
+            border: 2px solid rgba(243, 239, 230, 0.2);
+        }
+
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .logo-wrapper img {
+            width: clamp(7.5rem, 34vw, 14.5rem);
+            height: clamp(7.5rem, 34vw, 14.5rem);
+            border-radius: 50%;
+            object-fit: cover;
+            border: 10px solid var(--cream-bg);
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65);
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Cinta animada */
+        .marquee-bar {
+            background-color: var(--royal-blue);
+            color: var(--cream-bg);
+            padding: 0.6rem 0;
+            border-top: 4px solid var(--accent-orange);
+            border-bottom: 4px solid var(--navy-dark);
+            overflow: hidden;
+            white-space: nowrap;
+            font-weight: 900;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            font-size: clamp(0.6rem, 0.8vw, 0.85rem);
+        }
+
+        .marquee-track {
+            display: inline-block;
+            animation: marqueeScroll 22s linear infinite;
+        }
+
+        .marquee-track span {
+            margin: 0 0.8rem;
+            color: var(--accent-orange);
+        }
+
+        @keyframes marqueeScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Secciones Generales */
+        section {
+            padding: 2.8rem 4%;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 28rem;
+            margin: 0 auto 2rem auto;
+        }
+
+        .section-tag {
+            color: var(--accent-orange);
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: clamp(0.58rem, 0.72vw, 0.78rem);
+            display: block;
+            margin-bottom: 0.35rem;
+        }
+
+        h2.section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.5rem, 2.8vw, 2.5rem);
+            font-weight: 900;
+            color: var(--navy-dark);
+            line-height: 1.1;
+        }
+
+        .brush-stroke {
+            width: 4.5rem;
+            height: 0.35rem;
+            margin: 0.45rem auto 0 auto;
+        }
+
+        /* Bloques Visuales con Posters */
+        .poster-showcase {
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 1.6rem;
+            align-items: center;
+            margin-bottom: 2.2rem;
+            background-color: var(--cream-card);
+            padding: 1.4rem;
+            border-radius: 20px;
+            border: 4px solid var(--navy-dark);
+            box-shadow: 12px 12px 0px var(--royal-blue);
+        }
+
+        .poster-showcase.reverse {
+            grid-template-columns: 1.15fr 1fr;
+            box-shadow: 12px 12px 0px var(--accent-orange);
+        }
+
+        .poster-img-wrap {
+            border-radius: 14px;
+            overflow: hidden;
+            border: 4px solid var(--navy-dark);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+        }
+
+        .poster-img-wrap img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.35s ease;
+        }
+
+        .poster-img-wrap:hover img {
+            transform: scale(1.03);
+        }
+
+        .poster-text h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.15rem, 1.8vw, 1.75rem);
+            color: var(--royal-blue);
+            margin-bottom: 0.55rem;
+            line-height: 1.15;
+        }
+
+        .poster-text p {
+            font-size: clamp(0.68rem, 0.85vw, 0.9rem);
+            color: #1f2530;
+            margin-bottom: 0.65rem;
+            line-height: 1.5;
+        }
+
+        .goal-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-top: 0.6rem;
+        }
+
+        .goal-pill {
+            background-color: var(--navy-dark);
+            color: var(--cream-bg);
+            padding: 0.3rem 0.6rem;
+            border-radius: 8px;
+            font-weight: 800;
+            font-size: clamp(0.5rem, 0.62vw, 0.65rem);
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            border-left: 4px solid var(--accent-orange);
+        }
+
+        /* Case Studies Banner */
+        .cases-banner {
+            margin-top: 1.2rem;
+            background-color: var(--royal-blue);
+            color: var(--cream-bg);
+            border-radius: 22px;
+            padding: 1.6rem;
+            border: 4px solid var(--navy-dark);
+            box-shadow: 12px 12px 0px var(--navy-dark);
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 1.6rem;
+            align-items: center;
+        }
+
+        .cases-details {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .cases-details h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.2rem, 1.9vw, 1.85rem);
+            line-height: 1.15;
+        }
+
+        .case-pill {
+            background-color: rgba(19, 32, 53, 0.72);
+            padding: 0.9rem;
+            border-radius: 14px;
+            border-left: 6px solid var(--accent-orange);
+        }
+
+        .case-pill h4 {
+            color: var(--accent-orange);
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            font-size: clamp(0.62rem, 0.78vw, 0.82rem);
+            margin-bottom: 0.3rem;
+        }
+
+        .case-pill p {
+            font-size: clamp(0.62rem, 0.76vw, 0.8rem);
+            line-height: 1.45;
+        }
+
+        /* Who We Are & Our Team */
+        .team-section {
+            background-color: var(--navy-dark);
+            color: var(--cream-bg);
+            border-top: 8px solid var(--accent-orange);
+            border-bottom: 8px solid var(--royal-blue);
+        }
+
+        .team-section h2.section-title {
+            color: var(--cream-bg);
+        }
+
+        .team-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.25fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .our-team-frame {
+            position: relative;
+            background-color: var(--cream-bg);
+            padding: 0.5rem 0.5rem 0.85rem 0.5rem;
+            border-radius: 14px;
+            transform: rotate(-2deg);
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55);
+            transition: transform 0.3s ease;
+        }
+
+        .our-team-frame:hover {
+            transform: rotate(0deg) scale(1.02);
+        }
+
+        .crown-sticker {
+            position: absolute;
+            top: -1.1rem;
+            right: -0.45rem;
+            width: 2.6rem;
+            transform: rotate(14deg);
+            z-index: 5;
+        }
+
+        .our-team-frame img {
+            width: 100%;
+            height: clamp(8rem, 34vw, 12.5rem);
+            object-fit: cover;
+            border-radius: 8px;
+            background-color: #1f3354;
+            display: block;
+        }
+
+        .our-team-label {
+            margin-top: 0.45rem;
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1rem, 1.5vw, 1.45rem);
+            font-weight: 900;
+            color: var(--royal-blue);
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+        }
+
+        .our-team-label span {
+            color: var(--accent-orange);
+        }
+
+        .ebc-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--royal-blue);
+            color: var(--cream-bg);
+            padding: 0.38rem 0.8rem;
+            border-radius: 10px;
+            font-weight: 800;
+            font-size: clamp(0.55rem, 0.7vw, 0.74rem);
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            margin-bottom: 0.7rem;
+            border: 2.5px solid var(--accent-orange);
+        }
+
+        .team-story h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.15rem, 1.85vw, 1.8rem);
+            margin-bottom: 0.65rem;
+            color: var(--cream-bg);
+            line-height: 1.18;
+        }
+
+        .team-story p {
+            color: #e4eaf3;
+            margin-bottom: 0.65rem;
+            font-size: clamp(0.66rem, 0.84vw, 0.88rem);
+            line-height: 1.5;
+        }
+
+        .roster-title {
+            font-size: clamp(0.58rem, 0.74vw, 0.78rem);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--accent-orange);
+            font-weight: 800;
+            margin: 0.9rem 0 0.5rem 0;
+        }
+
+        .roster-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
+            gap: 0.5rem;
+        }
+
+        .member-chip {
+            background-color: rgba(255, 255, 255, 0.08);
+            border: 1.5px solid rgba(255, 255, 255, 0.18);
+            border-left: 5px solid var(--accent-orange);
+            padding: 0.48rem 0.65rem;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: clamp(0.58rem, 0.72vw, 0.76rem);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* TikTok & Videos Section */
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+            gap: 1.3rem;
+        }
+
+        .tiktok-card {
+            background-color: var(--cream-card);
+            border-radius: 18px;
+            overflow: hidden;
+            border: 3px solid var(--navy-dark);
+            box-shadow: 9px 9px 0px var(--navy-dark);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.25s ease;
+        }
+
+        .tiktok-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .tiktok-screen {
+            background: linear-gradient(135deg, var(--navy-dark) 0%, var(--royal-blue) 100%);
+            color: var(--cream-bg);
+            padding: 1.6rem 0.8rem;
+            text-align: center;
+            position: relative;
+            border-bottom: 4px solid var(--accent-orange);
+        }
+
+        .play-circle {
+            width: 2.1rem;
+            height: 2.1rem;
+            background-color: var(--accent-orange);
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 0.5rem auto;
+            font-size: 1rem;
+            box-shadow: 0 0 0 10px rgba(230, 108, 44, 0.25);
+        }
+
+        .tiktok-tag {
+            font-size: clamp(0.55rem, 0.68vw, 0.72rem);
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--cream-bg);
+        }
+
+        .tiktok-content {
+            padding: 1.1rem;
+        }
+
+        .tiktok-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(0.9rem, 1.25vw, 1.25rem);
+            color: var(--navy-dark);
+            margin-bottom: 0.45rem;
+            line-height: 1.2;
+        }
+
+        .tiktok-content p {
+            font-size: clamp(0.64rem, 0.8vw, 0.85rem);
+            color: #2f3744;
+            margin-bottom: 0.85rem;
+            line-height: 1.45;
+        }
+
+        .watch-btn {
+            display: inline-block;
+            background-color: var(--navy-dark);
+            color: var(--cream-bg);
+            padding: 0.48rem 0.95rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: clamp(0.55rem, 0.68vw, 0.72rem);
+            transition: background-color 0.25s;
+        }
+
+        .watch-btn:hover {
+            background-color: var(--accent-orange);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--navy-deep);
+            color: var(--cream-bg);
+            text-align: center;
+            padding: 1.8rem 1rem;
+            border-top: 5px solid var(--accent-orange);
+        }
+
+        footer .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.1rem, 1.7vw, 1.65rem);
+            font-weight: 900;
+            margin-bottom: 0.35rem;
+        }
+
+        footer .footer-logo span {
+            color: var(--accent-orange);
+        }
+
+        footer p {
+            font-size: clamp(0.58rem, 0.72vw, 0.76rem);
+            color: #c5cfde;
+        }
+
+        /* Responsivo para Teléfono y Tablet */
+        @media (max-width: 1024px) {
+            html {
+                font-size: 35px; /* Base general en teléfono: 35px */
+            }
+            nav {
+                justify-content: center;
+                text-align: center;
+            }
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 1.2rem;
+            }
+            .hero-visual {
+                order: -1;
+            }
+            .hero-text {
+                text-align: center;
+            }
+            .hero-subtext {
+                margin: 0 auto 1.1rem auto;
+            }
+            .hero-actions {
+                justify-content: center;
+            }
+            .btn-primary, .btn-secondary {
+                width: 100%;
+                max-width: 10rem;
+            }
+            .poster-showcase,
+            .poster-showcase.reverse,
+            .cases-banner,
+            .team-layout {
+                grid-template-columns: 1fr;
+                gap: 1.1rem;
+                padding: 0.95rem;
+            }
+            .poster-showcase.reverse .poster-img-wrap {
+                order: -1;
+            }
+            .our-team-frame {
+                transform: rotate(0deg);
+            }
+            .roster-grid,
+            .videos-grid {
+                grid-template-columns: 1fr;
+            }
+            section {
+                padding: 2rem 4%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="brand">✦ NOT JUST <span>SPORTS</span></div>
+        <ul>
+            <li><a href="#project">The Project</a></li>
+            <li><a href="#who-we-are">Who We Are</a></li>
+            <li><a href="#videos">TikTok & Videos</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header>
+        <svg class="bg-graphic graphic-left" viewBox="0 0 100 100" fill="none" stroke="#F3EFE6" stroke-width="4">
+            <path d="M15 42 L55 22 L55 78 L15 58 Z" fill="#E66C2C"/>
+            <rect x="8" y="42" width="10" height="16" rx="2" fill="#F3EFE6"/>
+            <path d="M22 60 L28 82 L38 79 L32 63" fill="#F3EFE6"/>
+            <line x1="68" y1="30" x2="86" y2="20" stroke="#E66C2C" stroke-width="5" stroke-linecap="round"/>
+            <line x1="72" y1="50" x2="92" y2="50" stroke="#E66C2C" stroke-width="5" stroke-linecap="round"/>
+            <line x1="68" y1="70" x2="86" y2="80" stroke="#E66C2C" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+
+        <svg class="bg-graphic graphic-right" viewBox="0 0 120 120" fill="none">
+            <circle cx="60" cy="60" r="36" stroke="#F3EFE6" stroke-width="4" fill="#183D8C"/>
+            <path d="M32 40 Q60 60 88 40" stroke="#F3EFE6" stroke-width="3"/>
+            <path d="M32 80 Q60 60 88 80" stroke="#F3EFE6" stroke-width="3"/>
+            <ellipse cx="60" cy="60" rx="55" ry="18" transform="rotate(-25 60 60)" stroke="#E66C2C" stroke-width="4"/>
+        </svg>
+
+        <div class="hero-container">
+            <div class="hero-text">
+                <div class="hero-badge">EBC Ethical Consulting Campaign • 2026</div>
+                <h1>Not Just<br><span>Sports</span></h1>
+                <p class="slogan">Same Game. Equal Rights.</p>
+                <p class="hero-subtext">
+                    Reclaiming respect in modern advertising. A student-led advocacy campaign from <strong>Escuela Bancaria y Comercial (EBC)</strong> challenging gender stereotypes and objectification in sports media.
+                </p>
+                <div class="hero-actions">
+                    <a href="https://www.tiktok.com/@beyondthelens_ebc?_r=1&_t=ZS-9BnUCWQelSm" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                        ▶ Follow Us on TikTok
+                    </a>
+                    <a href="#project" class="btn-secondary">
+                        Explore the Campaign ↓
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="logo-wrapper">
+                    <img src="static/logo.jpg" alt="Not Just Sports Official Logo">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Animated Marquee Banner -->
+    <div class="marquee-bar">
+        <div class="marquee-track">
+            SAME GAME • EQUAL RIGHTS <span>★</span> BEYOND OBJECTIFICATION <span>★</span> RESPECT IN ADVERTISING <span>★</span> EBC MORALITY & JUSTICE <span>★</span>
+            SAME GAME • EQUAL RIGHTS <span>★</span> BEYOND OBJECTIFICATION <span>★</span> RESPECT IN ADVERTISING <span>★</span> EBC MORALITY & JUSTICE <span>★</span>
+        </div>
+    </div>
+
+    <!-- Section 1: What the Project is About & Goals -->
+    <section id="project">
+        <div class="section-header">
+            <span class="section-tag">Beyond the Lens</span>
+            <h2 class="section-title">Campaign Vision & Impact</h2>
+            <svg class="brush-stroke" viewBox="0 0 200 18" fill="none">
+                <path d="M5 12 Q100 2 195 11" stroke="#E66C2C" stroke-width="7" stroke-linecap="round"/>
+            </svg>
+        </div>
+
+        <!-- Poster 1 -->
+        <div class="poster-showcase">
+            <div class="poster-img-wrap">
+                <img src="static/project_about.jpg" alt="What is our project about?">
+            </div>
+            <div class="poster-text">
+                <h3>Stop Objectification in Sports Media</h3>
+                <p>
+                    Modern corporate marketing often crosses ethical boundaries by using hyper-sexualization and gender stereotypes just to chase viral reach. <strong>Not Just Sports</strong> challenges the reduction of women in sports and betting ads to visual props.
+                </p>
+                <p>
+                    Through critical media analysis and campus advocacy, we raise awareness about how unethical advertising shapes public perception and reinforces harmful gender dynamics.
+                </p>
+                <div class="goal-pills">
+                    <span class="goal-pill">Critical Thinking</span>
+                    <span class="goal-pill">Media Awareness</span>
+                    <span class="goal-pill">Dignified Representation</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Poster 2 -->
+        <div class="poster-showcase reverse">
+            <div class="poster-text">
+                <h3>A Mindset Shift Toward Respectful Media</h3>
+                <p>
+                    <strong>Phase 1 — Corporate Dialogue:</strong> We formally contacted brands like <strong>Novig</strong> and <strong>Unilever (AXE)</strong> to invite open, constructive conversations about ethical creative standards.
+                </p>
+                <p>
+                    <strong>Phase 2 — Collective Action:</strong> On campus at EBC, we host visual exhibitions, interactive workshops, and a student pledge demanding equality, empowerment, and a fairer media landscape.
+                </p>
+                <div class="goal-pills">
+                    <span class="goal-pill">Equality</span>
+                    <span class="goal-pill">Collective Action</span>
+                    <span class="goal-pill">Empowerment</span>
+                </div>
+            </div>
+            <div class="poster-img-wrap">
+                <img src="static/achieve.jpg" alt="What do we want to achieve?">
+            </div>
+        </div>
+
+        <!-- Poster 3 -->
+        <div class="cases-banner">
+            <div class="poster-img-wrap">
+                <img src="static/case_studies.jpg" alt="Our Case Studies: Novig and AXE">
+            </div>
+            <div class="cases-details">
+                <div>
+                    <span style="color: var(--accent-orange); font-weight: 800; letter-spacing: 1.5px; font-size: clamp(0.55rem, 0.7vw, 0.75rem); text-transform: uppercase;">Deconstructing Real Campaigns</span>
+                    <h3>The Ads Under Our Lens</h3>
+                </div>
+                <div class="case-pill">
+                    <h4>01. Novig ("Just Sports" ft. Sydney Sweeney)</h4>
+                    <p>Examining the blurred line between female athletic empowerment and male-gaze objectification in sports betting ads.</p>
+                </div>
+                <div class="case-pill">
+                    <h4>02. AXE ("The Axe Effect")</h4>
+                    <p>Deconstructing decades of advertising tropes portraying women as passive rewards rather than equals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Who We Are / Our Team -->
+    <section id="who-we-are" class="team-section">
+        <div class="section-header">
+            <span class="section-tag">The Minds Behind the Campaign</span>
+            <h2 class="section-title">Who We Are</h2>
+            <svg class="brush-stroke" viewBox="0 0 200 18" fill="none">
+                <path d="M5 12 Q100 2 195 11" stroke="#E66C2C" stroke-width="7" stroke-linecap="round"/>
+            </svg>
+        </div>
+
+        <div class="team-layout">
+            <div class="our-team-frame">
+                <svg class="crown-sticker" viewBox="0 0 100 70" fill="none">
+                    <path d="M10 55 L18 18 L40 40 L52 10 L66 40 L86 18 L90 55 Z" stroke="#E66C2C" stroke-width="6" stroke-linejoin="round" fill="#F3EFE6"/>
+                    <line x1="12" y1="63" x2="88" y2="63" stroke="#E66C2C" stroke-width="6" stroke-linecap="round"/>
+                </svg>
+
+                <img src="static/our_team.jpg" alt="Our Team - EBC Students">
+                <div class="our-team-label"><span>★</span> OUR TEAM <span>★</span></div>
+            </div>
+
+            <div class="team-story">
+                <div class="ebc-badge">🎓 Escuela Bancaria y Comercial (EBC)</div>
+                <h3>Business Students Advocating for Ethical Marketing</h3>
+                <p>
+                    We are undergraduate students at <strong>Escuela Bancaria y Comercial (EBC)</strong> (Group 003), driven by the conviction that commercial success and human dignity should never be opposites.
+                </p>
+                <p>
+                    As part of our <em>Morality and Justice</em> course, we launched this <strong>Ethical Consulting Project</strong> to bridge business strategy with social responsibility. Rather than merely criticizing brands from the sidelines, we investigate real-world advertising decisions, engage directly with corporate teams, and empower fellow students to become critical, conscious media consumers.
+                </p>
+                <p>
+                    Our mission is simple: prove that brands can be bold, creative, and profitable without relying on stereotypes or objectification.
+                </p>
+
+                <div class="roster-title">Campaign Team Members:</div>
+                <div class="roster-grid">
+                    <div class="member-chip">✦ Nicole Aguilera García</div>
+                    <div class="member-chip">✦ Iker de Ávila Avilés</div>
+                    <div class="member-chip">✦ Evan Rodríguez Martínez</div>
+                    <div class="member-chip">✦ Mauricio Castillo Elizondo</div>
+                    <div class="member-chip">✦ Ángel Adrian Ramírez Acero</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: TikTok & Campaign Videos -->
+    <section id="videos">
+        <div class="section-header">
+            <span class="section-tag">Watch & Share</span>
+            <h2 class="section-title">TikTok & Campaign Videos</h2>
+            <svg class="brush-stroke" viewBox="0 0 200 18" fill="none">
+                <path d="M5 12 Q100 2 195 11" stroke="#E66C2C" stroke-width="7" stroke-linecap="round"/>
+            </svg>
+        </div>
+
+        <div class="videos-grid">
+            <div class="tiktok-card">
+                <div class="tiktok-screen">
+                    <div class="play-circle">▶</div>
+                    <div class="tiktok-tag">TikTok Episode 01</div>
+                </div>
+                <div class="tiktok-content">
+                    <h3>Novig & Sydney Sweeney Breakdown</h3>
+                    <p>We unpack the viral sports campaign and ask: where is the line between empowerment and objectification?</p>
+                    <a href="https://www.tiktok.com/@beyondthelens_ebc?_r=1&_t=ZS-9BnUCWQelSm" target="_blank" rel="noopener noreferrer" class="watch-btn">Watch on TikTok →</a>
+                </div>
+            </div>
+
+            <div class="tiktok-card">
+                <div class="tiktok-screen">
+                    <div class="play-circle">▶</div>
+                    <div class="tiktok-tag">TikTok Episode 02</div>
+                </div>
+                <div class="tiktok-content">
+                    <h3>The AXE Effect Under the Ethical Lens</h3>
+                    <p>How classic deodorant commercials shaped harmful gender tropes—and what modern brands must do differently.</p>
+                    <a href="https://www.tiktok.com/@beyondthelens_ebc?_r=1&_t=ZS-9BnUCWQelSm" target="_blank" rel="noopener noreferrer" class="watch-btn">Watch on TikTok →</a>
+                </div>
+            </div>
+
+            <div class="tiktok-card">
+                <div class="tiktok-screen">
+                    <div class="play-circle">▶</div>
+                    <div class="tiktok-tag">TikTok Episode 03</div>
+                </div>
+                <div class="tiktok-content">
+                    <h3>EBC Campus Voices & Pledge</h3>
+                    <p>Students at Escuela Bancaria y Comercial share their thoughts on respectful representation in sports and media.</p>
+                    <a href="https://www.tiktok.com/@beyondthelens_ebc?_r=1&_t=ZS-9BnUCWQelSm" target="_blank" rel="noopener noreferrer" class="watch-btn">Watch on TikTok →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">NOT JUST <span>SPORTS</span></div>
+        <p>Same Game. Equal Rights. • Ethical Consulting Project at Escuela Bancaria y Comercial (EBC) • 2026</p>
+    </footer>
+
+</body>
+</html>
